@@ -253,7 +253,7 @@
 
 /* Begin XCConfigurationList section */
 		GG0001 /* Build configuration list for PBXProject "SamsungTVRemote" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				II0001 /* Debug */,
 				II0002 /* Release */,
@@ -262,7 +262,7 @@
 			defaultConfigurationName = Release;
 		};
 		GG0002 /* Build configuration list for PBXNativeTarget "SamsungTVRemote" */ = {
-			isa = PBXConfigurationList;
+			isa = XCConfigurationList;
 			buildConfigurations = (
 				II0003 /* Debug */,
 				II0004 /* Release */,
